@@ -5,7 +5,7 @@
 Paste public GitHub repository link here after publishing:
 
 ```text
-https://github.com/<your-username>/solana-tx-doctor-skill
+https://github.com/siey09/solana-tx-doctor-skill
 ```
 
 ## Project name
@@ -35,7 +35,7 @@ The repo follows the Solana AI Kit/reference skill shape: a `skill/SKILL.md` ent
 ## Install
 
 ```bash
-git clone https://github.com/<your-username>/solana-tx-doctor-skill
+git clone https://github.com/siey09/solana-tx-doctor-skill
 cd solana-tx-doctor-skill
 ./install-custom.sh
 ```
